@@ -3,7 +3,7 @@
 
 package:
   name: r-bbmle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 886589af4a6f161992a3605f2312589a00598435a7c78de7a128e0134bc44e2c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
